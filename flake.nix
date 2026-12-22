@@ -17,21 +17,21 @@
       forAllSystems = nixpkgs.lib.genAttrs systems;
 
       rocRelease = {
-        versionDate = "2026-12-20";
-        buildId = "01b1412";
-        baseUrl = "https://github.com/roc-lang/nightlies/releases/download/nightly-2026-12-20-01b1412";
+        versionDate = "2026-12-21";
+        buildId = "7b8f42a";
+        baseUrl = "https://github.com/roc-lang/nightlies/releases/download/nightly-2026-12-21-7b8f42a";
         archives = {
           aarch64-darwin = {
             platform = "macos_apple_silicon";
-            hash = "sha256-mnzyMLo5WiA7mUq/vteVNBiLc/LE91OmyTA8hhSnFls=";
+            hash = "sha256-VbkqamdOfWV1Sk1+W5Pxz4RZRq7rCb7Uv2TIgciuiBc=";
           };
           aarch64-linux = {
             platform = "linux_arm64";
-            hash = "sha256-MTSF15mYh3mbFGgL8+TF2qtrX0TgwvVNh/qL/2oeT1I=";
+            hash = "sha256-Juv5Z2gwosJfxZUzdFxM9P7LdtNBBXBFHvu6v7eqd9A=";
           };
           x86_64-linux = {
             platform = "linux_x86_64";
-            hash = "sha256-UbBADLw5QPG5wz7OzizdfAdlD7/fBD5mIorbMdYrNuE=";
+            hash = "sha256-2QzIia3ROEjrq5P1JT/I0BxL3CaK0hYGRoTewITLu/A=";
           };
         };
       };
